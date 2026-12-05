@@ -12,7 +12,7 @@ function App() {
       <Navbar></Navbar>
       <main className="main-content">
         <Routes>
-          <Route path="/" element={<Home />}></Route>
+          <Route path="/React-movie-web/" element={<Home />}></Route>
           <Route path="/favorite" element={<Favorite />}></Route>
         </Routes>
       </main>
